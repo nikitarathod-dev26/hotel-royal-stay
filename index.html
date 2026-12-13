@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Royal Stay | Luxury & Comfort</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. Navbar -->
+  <header class="navbar">
+    <div class="logo">Royal<span>Stay</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#booking">Book Now</a></li>
+      </ul>
+    </nav>
+    <a href="#booking" class="nav-btn">Reserve Now</a>
+  </header>
+
+  <!-- 2. Hero Section (Uses image-8) -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="subtitle">WELCOME TO LUXURY</span>
+      <h1>Experience Royal Comfort & Elegance</h1>
+      <p>Discover world-class hospitality, breathtaking pool views, and unforgettable stays.</p>
+      <div class="hero-btns">
+        <a href="#rooms" class="btn-gold">Explore Rooms</a>
+        <a href="#booking" class="btn-outline">Book Your Stay</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. About Section (Uses image-7) -->
+  <section id="about" class="about">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="/image-7.jpg" alt="Hotel Royal Stay Lobby">
+      </div>
+      <div class="about-text">
+        <span class="section-tag">ABOUT US</span>
+        <h2>A Sanctuary of Peace and Luxury</h2>
+        <p>Located in a serene setting, Hotel Royal Stay blends contemporary architecture with warm hospitality. From our grand lounge to our poolside villas, every detail is crafted for your comfort.</p>
+        <div class="stats">
+          <div><h3>50+</h3><p>Luxury Rooms</p></div>
+          <div><h3>4.9★</h3><p>Guest Rating</p></div>
+          <div><h3>24/7</h3><p>Room Service</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Rooms Section (Uses image-6, image-5, image-4) -->
+  <section id="rooms" class="rooms">
+    <div class="section-header">
+      <span class="section-tag">ACCOMMODATION</span>
+      <h2>Our Signature Rooms & Suites</h2>
+    </div>
+    
+    <div class="room-cards">
+      <!-- Room 1: Deluxe Room (image-6) -->
+      <div class="card">
+        <div class="card-img">
+          <img src="/image-6.jpg" alt="Deluxe Room">
+          <span class="price-badge">₹2,500 / night</span>
+        </div>
+        <div class="card-body">
+          <h3>Deluxe Room</h3>
+          <p>Modern wooden interiors, cozy lounge seating, smart TV, and high-speed Wi-Fi.</p>
+          <button class="select-room-btn" data-price="2500">Select This Room</button>
+        </div>
+      </div>
+
+      <!-- Room 2: Executive Ocean Suite (image-5) -->
+      <div class="card">
+        <div class="card-img">
+          <img src="/image-5.jpg" alt="Executive Ocean Suite">
+          <span class="price-badge">₹4,500 / night</span>
+        </div>
+        <div class="card-body">
+          <h3>Executive Ocean Suite</h3>
+          <p>Spacious tropical suite with panoramic sea views, private deck, and complimentary breakfast.</p>
+          <button class="select-room-btn" data-price="4500">Select This Room</button>
+        </div>
+      </div>
+
+      <!-- Room 3: Royal Pool Villa (image-4) -->
+      <div class="card">
+        <div class="card-img">
+          <img src="/image-4.jpg" alt="Royal Pool Villa">
+          <span class="price-badge">₹7,000 / night</span>
+        </div>
+        <div class="card-body">
+          <h3>Royal Pool Villa</h3>
+          <p>Two-story private villa with outdoor lounge deck, illuminated pool, and personal service.</p>
+          <button class="select-room-btn" data-price="7000">Select This Room</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Photo Gallery Section (Uses image-1, image-2, image-3) -->
+  <section id="gallery" class="gallery">
+    <div class="section-header">
+      <span class="section-tag">GALLERY</span>
+      <h2>Glimpses of Royal Stay</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="/image-1.jpg" alt="Gourmet Breakfast">
+        <div class="gallery-overlay"><h4>Gourmet Breakfast</h4></div>
+      </div>
+      <div class="gallery-item">
+        <img src="/image-2.jpg" alt="Infinity Pool View">
+        <div class="gallery-overlay"><h4>Scenic Infinity Pool</h4></div>
+      </div>
+      <div class="gallery-item">
+        <img src="/image-3.jpg" alt="Grand Dining Hall">
+        <div class="gallery-overlay"><h4>Grand Dining & Buffet</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Amenities Section -->
+  <section id="amenities" class="amenities">
+    <div class="section-header">
+      <span class="section-tag">FACILITIES</span>
+      <h2>World-Class Amenities</h2>
+    </div>
+    <div class="amenities-grid">
+      <div class="amenity-card">🏊‍♂️ <h4>Infinity Pool</h4><p>Scenic outdoor swimming pool with mountain & sea views.</p></div>
+      <div class="amenity-card">🍽️ <h4>Fine Dining</h4><p>Lavish buffet and gourmet breakfast spread.</p></div>
+      <div class="amenity-card">📶 <h4>Free 5G Wi-Fi</h4><p>Seamless high-speed internet across all villas.</p></div>
+      <div class="amenity-card">🛎️ <h4>24/7 Concierge</h4><p>Dedicated hospitality team at your service.</p></div>
+    </div>
+  </section>
+
+  <!-- 7. Booking Section -->
+  <section id="booking" class="booking">
+    <div class="booking-box">
+      <span class="section-tag">RESERVATION</span>
+      <h2>Book Your Stay Instantly</h2>
+      <form id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guestName">Full Name</label>
+            <input type="text" id="guestName" placeholder="e.g. Nikita" required>
+          </div>
+          <div class="form-group">
+            <label for="guestPhone">Phone Number</label>
+            <input type="tel" id="guestPhone" placeholder="+91 98765 43210" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="roomType">Select Room</label>
+            <select id="roomType">
+              <option value="2500">Deluxe Room (₹2,500/night)</option>
+              <option value="4500">Executive Ocean Suite (₹4,500/night)</option>
+              <option value="7000">Royal Pool Villa (₹7,000/night)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="nights">Number of Nights</label>
+            <input type="number" id="nights" min="1" max="30" value="1" required>
+          </div>
+        </div>
+
+        <div class="total-bar">
+          <span>Estimated Total:</span>
+          <strong id="totalPrice">₹2,500</strong>
+        </div>
+
+        <button type="submit" class="btn-gold full-width">Confirm Booking</button>
+      </form>
+      <div id="bookingMessage" class="booking-message"></div>
+    </div>
+  </section>
+
+  <!-- 8. Footer -->
+  <footer class="footer">
+    <h3>Royal<span>Stay</span></h3>
+    <p>Luxury Resort & Villas | Contact: +91 98765 43210</p>
+    <p class="copyright">&copy; 2026 Hotel Royal Stay. Designed & Coded by Nikita.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
